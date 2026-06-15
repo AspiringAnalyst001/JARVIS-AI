@@ -1,79 +1,219 @@
-# ⚡ JARVIS — Personal AI Assistant
+# 🤖 J.A.R.V.I.S AI Assistant
 
-A free, working AI assistant powered by Claude.
+J.A.R.V.I.S (Just A Rather Very Intelligent System) is a local AI-powered virtual assistant built using Python, FastAPI, Ollama, ChromaDB, and Faster-Whisper. The assistant supports conversational AI, voice input, memory storage, web search, and local Large Language Models (LLMs) running entirely on your machine.
+
+## 🚀 Features
+
+* 💬 AI Chat Assistant powered by Ollama
+* 🎙️ Voice-to-Text using Faster-Whisper
+* 🧠 Long-Term Memory using ChromaDB
+* 🌐 Web Search Integration
+* ⚡ FastAPI Backend
+* 🎨 Modern Responsive Frontend
+* 🔒 Fully Local and Privacy Friendly
+* 📂 Document and Context Retrieval
+* 📝 Conversation History Management
 
 ---
 
-## 🚀 Quick Start (5 minutes)
+## 🛠️ Tech Stack
 
-### 1. Get your free API key
-→ https://console.anthropic.com (free credits included)
+### Backend
 
-### 2. Option A: Web UI (easiest, no install)
-1. Open `jarvis_ui.html` in your browser
-2. Paste your API key in the bottom field
-3. Start talking to JARVIS!
+* Python
+* FastAPI
+* Uvicorn
+* Ollama
+* ChromaDB
+* Sentence Transformers
+* Faster-Whisper
 
-### 3. Option B: Terminal version
-```bash
-# Install core dependency
-pip install anthropic
+### Frontend
 
-# Set your API key
-export ANTHROPIC_API_KEY=sk-ant-YOUR_KEY_HERE
+* HTML5
+* CSS3
+* JavaScript
 
-# Run JARVIS
-python jarvis.py
+### AI Models
+
+* Qwen 2.5 Coder 7B
+* Llama 3
+* Mistral
+* Any Ollama-compatible model
+
+---
+
+## 📁 Project Structure
+
+```text
+JARVIS/
+│
+├── main.py
+├── requirements.txt
+├── chroma_db/
+├── uploads/
+├── static/
+│   ├── style.css
+│   ├── script.js
+│
+├── templates/
+│   └── index.html
+│
+└── README.md
 ```
 
-### 4. Add voice (optional)
+---
+
+## ⚙️ Installation
+
+### Clone Repository
+
 ```bash
-# Mac
-brew install portaudio
-pip install pyttsx3 speechrecognition pyaudio
-
-# Linux
-sudo apt install portaudio19-dev python3-pyaudio
-pip install pyttsx3 speechrecognition pyaudio
-
-# Windows
-pip install pyttsx3 speechrecognition pyaudio
+git clone https://github.com/AspiringAnalyst001/JARVIS-AI.git
+cd JARVIS-AI
 ```
 
-### 5. Add memory (optional)
+### Create Virtual Environment
+
 ```bash
-pip install chromadb
+python -m venv venv
+```
+
+Activate Environment
+
+#### Windows
+
+```bash
+venv\Scripts\activate
+```
+
+#### Linux/Mac
+
+```bash
+source venv/bin/activate
+```
+
+### Install Dependencies
+
+```bash
+pip install -r requirements.txt
 ```
 
 ---
 
-## 💬 Commands (terminal version)
-| Command | Action |
-|---|---|
-| `voice` | Toggle voice on/off |
-| `save <fact>` | Save to long-term memory |
-| `quit` | Exit JARVIS |
+## 🦙 Install Ollama
+
+Download Ollama:
+
+https://ollama.com/download
+
+Pull a model:
+
+```bash
+ollama pull qwen2.5-coder:7b
+```
+
+or
+
+```bash
+ollama pull llama3
+```
+
+Verify:
+
+```bash
+ollama list
+```
 
 ---
 
-## 🛠️ Built-in Tools
-- ⏰ **Get time** — current date/time
-- 🔍 **Web search** — DuckDuckGo (free, no key)
-- 📄 **Read files** — from your filesystem
-- ✏️ **Write files** — to your filesystem
+## ▶️ Running JARVIS
+
+Start Ollama:
+
+```bash
+ollama serve
+```
+
+Run FastAPI Server:
+
+```bash
+uvicorn main:app --reload
+```
+
+Open Browser:
+
+```text
+http://localhost:8000
+```
 
 ---
 
-## 💰 Cost
-- Free tier: ~500–1000 messages with new account credits
-- After that: ~$0.001 per message with Haiku model (very cheap)
+## 🎤 Voice Assistant
+
+JARVIS uses Faster-Whisper for local speech recognition.
+
+Supported Features:
+
+* Voice Commands
+* Speech-to-Text
+* AI Response Generation
+* Context-Aware Conversations
 
 ---
 
-## 🔧 Upgrade Ideas
-- Add Whisper for better voice recognition
-- Connect Gmail API for email management
-- Add Home Assistant for smart home control
-- Build a wake word with Porcupine
-- Deploy to a Raspberry Pi for always-on assistant
-"# JARVIS-AI" 
+## 🧠 Memory System
+
+JARVIS stores previous conversations using ChromaDB.
+
+Capabilities:
+
+* Conversation Recall
+* Context Retention
+* Persistent Memory Storage
+* Semantic Search
+
+---
+
+## 🌟 Future Improvements
+
+* Wake Word Detection
+* Text-to-Speech
+* Image Understanding
+* PDF Knowledge Base
+* Multi-Agent Support
+* Home Automation Integration
+* Mobile App Support
+
+---
+
+## 📸 Screenshots
+
+Add screenshots of your JARVIS interface here.
+
+```markdown
+![JARVIS Dashboard](screenshots/dashboard.png)
+```
+
+---
+
+## 👨‍💻 Author
+
+**Daipayan Sengupta**
+
+* Data Analyst
+* Business Analyst
+* Python Developer
+* AI & Automation Enthusiast
+
+GitHub: https://github.com/AspiringAnalyst001
+
+---
+
+## 📜 License
+
+This project is open-source and available under the MIT License.
+
+---
+
+### ⭐ If you found this project useful, please give it a star on GitHub!
