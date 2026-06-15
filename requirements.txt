@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+
+ollama
+sentence-transformers
+faster-whisper
+
+chromadb
+python-multipart
+pydantic
+
+duckduckgo-search
+torch
